@@ -1,5 +1,9 @@
 # Integral Studio Web
 
+> **Integral Studio Web is part of [Integral Studio](https://github.com/lpts1011/Integral-Calculator) now**, one program for the Mac and the [browser](https://lpts1011.github.io/Integral-Calculator/). Since version 2.0.0 everything new is there. This repository is kept as it was and does not change any more.
+>
+> Its versions are 1.10.0 to 1.10.7 in the [common numbering](https://github.com/lpts1011/Integral-Calculator/blob/main/docs/VERSIONS.md), with [their releases](https://github.com/lpts1011/Integral-Calculator/releases/tag/studio-web-v10.7).
+
 **[Open Integral](https://lpts1011.github.io/Integral-Studio-Web/)** · **[Open Canvas](https://lpts1011.github.io/Integral-Studio-Web/?mode=canvas)**
 
 [![Web checks and deployment](https://github.com/lpts1011/Integral-Studio-Web/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/lpts1011/Integral-Studio-Web/actions/workflows/pages.yml)
